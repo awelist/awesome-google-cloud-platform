@@ -133,6 +133,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Learning Resources
 
+- [Anriku Patterns](https://anriku.com/en/patterns/feed.xml) - Full-text Atom feed on running Cloud Run, BigQuery and other Google Cloud services.
 - [Google Cloud Skills Boost](https://www.cloudskillsboost.google/) – Labs, quests, and learning paths.
 - [Google Cloud YouTube Channel](https://www.youtube.com/user/googlecloudplatform) – Tutorials and announcements.
 - [Google Cloud Blog](https://cloud.google.com/blog/) – Official updates and engineering insights.
